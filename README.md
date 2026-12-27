@@ -13,8 +13,10 @@ Nhật ký tự học hằng tuần của Nguyễn Sỹ Hồng Quân. Lộ trìn
 | 5 | từ 24/07/2027 | Embedded Linux, driver | ⚪ |
 | 6 | từ 18/09/2027 | DSP, TinyML, bảo mật | ⚪ |
 
+Mô-đun đã xong trên Embedded Lab: M0 ✅
+
 Song song: Harvard CS50x · NandGame · pwn.college (Linux Luminarium)
 
 ## Nhật ký
 
-- [2026 — Tuần 52](2026/W52.md)
+- [2026 — Tuần 52](2026/W52.md) — xong Mô-đun 0
